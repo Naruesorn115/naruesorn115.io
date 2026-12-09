@@ -3,48 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naruesorn115 | กิจกรรม</title> 
+    <meta name="description" content="กิจกรรมและประสบการณ์การแข่งขันเขียนโปรแกรมของนฤสรณ์ วิจิตร">
+    <title>กิจกรรม | นฤสรณ์ วิจิตร</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <div class="container">
-        
-        <header>
-            <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t39.30808-1/509364605_1774064116839909_4020097471911542166_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=109&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeFWQGdf6tzguDhyOnSji-oDXEJ_WvhukbxcQn9a-G6RvKQev94FCnP_4wad8nfyxi6fjSFHmCxVqIfMadMz6KU_&_nc_ohc=2Z5uaf7x8XwQ7kNvwFqU7db&_nc_oc=Adn1o5Jjk4P-oUU6VuYewKOFx2yrzeyjVZjf8MFtunDfwhq3KWnkkR5P2mEGWmCmegI&_nc_zt=24&_nc_ht=scontent-bkk1-2.xx&_nc_gid=hyW71kKXVGOR19C4DiGqqA&oh=00_Afg356AaGZp6pDLftdfoFBDs2tWlV_QuykRqDP4E3Du6Bg&oe=6919E2AC" alt="รูปโปรไฟล์" class="profile-img"> 
-            <h1>Naruesorn Wichit</h1>
-
+        <header class="site-header">
+            <div class="header-mark">
+                <div class="profile-display">
+                    <img class="profile-img" src="assets/profile.jpg" alt="รูปโปรไฟล์ของนฤสรณ์ วิจิตร">
+                </div>
+                <div>
+                    <p class="eyebrow">Portfolio · Computer Science</p>
+                    <h1>นฤสรณ์ วิจิตร</h1>
+                    <p class="header-subtitle">Naruesorn Wichit · Software Developer</p>
+                </div>
+            </div>
         </header>
-
-        <nav class="navbar">
+        <nav class="navbar" aria-label="เมนูหลัก">
             <ul>
                 <li><a href="index.html">หน้าแรก</a></li>
                 <li><a href="skills.html">ทักษะ</a></li>
                 <li><a href="projects.html">ผลงาน</a></li>
                 <li><a href="education.html">การศึกษา</a></li>
-                <li><a href="achievements.html">กิจกรรม/ผลงานอื่น</a></li>
+                <li><a href="achievements.html" aria-current="page">กิจกรรม</a></li>
                 <li><a href="contact.html">ติดต่อ</a></li>
             </ul>
         </nav>
-        
-        <hr>
-        
-        <section id="main-content">
-            <h2>กิจกรรมและผลงานอื่น ๆ (Activities / Achievements)</h2>
-         
-            
-            <ul>
-                <li>...</li>
-              
-            </ul>
-        </section>
-        
-        <hr>
+        <main>
+            <header class="page-intro">
+                <p class="section-kicker">Activities &amp; Experience</p>
+                <h2>กิจกรรมและประสบการณ์</h2>
+                <p>ประสบการณ์ที่ได้ฝึกการคิดวิเคราะห์และทักษะการเขียนโปรแกรม</p>
+            </header>
 
-        
-
+            <section class="content-section" aria-label="รายการกิจกรรม">
+                <article class="activity-item">
+                    <h3>การแข่งขันเขียนโปรแกรมระดับอุดมศึกษา</h3>
+                    <span class="item-meta">Competitive Programming 2025 · ครั้งที่ 3</span>
+                    <p>
+                        เข้าร่วมการแข่งขันเขียนโปรแกรมด้วยภาษาคอมพิวเตอร์
+                        ณ จังหวัดอุบลราชธานี ได้ฝึกการคิดเชิงอัลกอริทึม การแก้ปัญหา
+                        และการนำความรู้ด้านคอมพิวเตอร์ไปประยุกต์ใช้ภายใต้โจทย์การแข่งขัน
+                    </p>
+                </article>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <p>นฤสรณ์ วิจิตร · Portfolio</p>
+            <p><a href="mailto:Naruesorn48@gmail.com">Naruesorn48@gmail.com</a></p>
+        </footer>
     </div>
-
     <script src="profile-photo.js"></script>
 </body>
 </html>

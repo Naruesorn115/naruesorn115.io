@@ -3,58 +3,287 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naruesorn115 | หน้าแรก</title> 
+    <meta
+        name="description"
+        content="Portfolio ของนฤสรณ์ วิจิตร นักศึกษาวิทยาการคอมพิวเตอร์และผู้สนใจด้านการพัฒนาซอฟต์แวร์"
+        data-th="Portfolio ของนฤสรณ์ วิจิตร นักศึกษาวิทยาการคอมพิวเตอร์และผู้สนใจด้านการพัฒนาซอฟต์แวร์"
+        data-en="Portfolio of Naruesorn Wichit, a computer science student interested in software development."
+    >
+    <title>นฤสรณ์ วิจิตร | Portfolio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
+<body class="one-page">
     <div class="container">
-        
-        <header>
-            <img src="https://scontent-bkk1-2.xx.fbcdn.net/v/t39.30808-1/509364605_1774064116839909_4020097471911542166_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=109&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeFWQGdf6tzguDhyOnSji-oDXEJ_WvhukbxcQn9a-G6RvKQev94FCnP_4wad8nfyxi6fjSFHmCxVqIfMadMz6KU_&_nc_ohc=2Z5uaf7x8XwQ7kNvwFqU7db&_nc_oc=Adn1o5Jjk4P-oUU6VuYewKOFx2yrzeyjVZjf8MFtunDfwhq3KWnkkR5P2mEGWmCmegI&_nc_zt=24&_nc_ht=scontent-bkk1-2.xx&_nc_gid=hyW71kKXVGOR19C4DiGqqA&oh=00_Afg356AaGZp6pDLftdfoFBDs2tWlV_QuykRqDP4E3Du6Bg&oe=6919E2AC" alt="รูปโปรไฟล์" class="profile-img"> 
-            <h1>Naruesorn Wichit</h1>
+        <header class="site-header">
+            <div class="header-mark">
+                <div class="profile-display">
+                    <img
+                        class="profile-img"
+                        src="assets/profile.jpg"
+                        alt="รูปโปรไฟล์ของนฤสรณ์ วิจิตร"
+                        data-th-alt="รูปโปรไฟล์ของนฤสรณ์ วิจิตร"
+                        data-en-alt="Profile photo of Naruesorn Wichit"
+                    >
+                </div>
+                <div class="header-copy">
+                    <h1 data-th="นฤสรณ์ วิจิตร" data-en="Naruesorn Wichit">นฤสรณ์ วิจิตร</h1>
+                    <p class="header-subtitle" data-th="Naruesorn Wichit · นักพัฒนาซอฟต์แวร์" data-en="Naruesorn Wichit · Software Developer">Naruesorn Wichit · นักพัฒนาซอฟต์แวร์</p>
+                </div>
+                <img
+                    class="header-art"
+                    src="assets/astronaut-saturn.svg"
+                    alt="นักบินอวกาศลอยอยู่ใกล้ดาวเสาร์"
+                    data-th-alt="นักบินอวกาศลอยอยู่ใกล้ดาวเสาร์"
+                    data-en-alt="An astronaut floating near Saturn"
+                >
+            </div>
         </header>
 
-        <nav class="navbar">
+        <nav class="navbar" aria-label="เมนูหลัก" data-th-aria-label="เมนูหลัก" data-en-aria-label="Main navigation">
             <ul>
-                <li><a href="index.html">หน้าแรก</a></li>
-                <li><a href="skills.html">ทักษะ</a></li>
-                <li><a href="projects.html">ผลงาน</a></li>
-                <li><a href="education.html">การศึกษา</a></li>
-                <li><a href="achievements.html">กิจกรรม/ผลงานอื่น</a></li>
-                <li><a href="contact.html">ติดต่อ</a></li>
+                <li><a href="#home" data-th="เกี่ยวกับ" data-en="About" aria-current="location">เกี่ยวกับ</a></li>
+                <li><a href="#skills" data-th="ประวัติ" data-en="Resume">ประวัติ</a></li>
+                <li><a href="#projects" data-th="ผลงาน" data-en="Portfolio">ผลงาน</a></li>
+                <li><a href="#contact" data-th="ติดต่อ" data-en="Contact">ติดต่อ</a></li>
+                <li>
+                    <div class="language-switch" role="group" aria-label="เปลี่ยนภาษา" data-th-aria-label="เปลี่ยนภาษา" data-en-aria-label="Switch language">
+                        <button type="button" data-language="en" aria-pressed="false">EN</button>
+                        <button type="button" data-language="th" aria-pressed="true">TH</button>
+                    </div>
+                </li>
             </ul>
         </nav>
-        
-        <hr>
-        
-        <section id="main-content">
-            <h2>แนะนำตัว (Introduction / Profile)</h2>
-            <ul>
-                <li>ชื่อ: นาย นฤสรณ์ วิจิตร</li>
-                <li>ชื่อภาษาอังกฤษ: Naruesorn Wichit</li>
-                <li>ชื่อเล่น: บอส</li>
-                <li>อายุ: 21 ปี</li>
-                <li>วันเกิด: 12 กุมภาพันธ์ 2548</li>
-                <li>สถานะ: นักศึกษาชั้นปีที่ 3</li>
-                <li>คณะ: วิทยาศาสตร์</li>
-                <li>สาขา: วิทยาการคอมพิวเตอร์</li>
-                <li>มหาวิทยาลัยราชภัฏอุดรธานี</li>
-            </ul>
 
-            <h3>จุดประสงค์</h3>
-            <p>Portfolio นี้จัดทำขึ้นเพื่อให้ผู้สนใจได้รู้จักตัวตน ความรู้ ความสนใจ และศักยภาพในการทำงานของผม</p>
-            
-            <h3>ความสนใจพิเศษ</h3>
-            <ul>
-                <li>AI (ปัญญาประดิษฐ์)</li>
-                <li>Web Development (การพัฒนาเว็บไซต์)</li>
-                <li>Data Science (วิทยาศาสตร์ข้อมูล)</li>
-                <li>Cybersecurity (ความมั่นคงปลอดภัยไซเบอร์)</li>
-            </ul>
-        </section>
+        <main>
+            <section class="hero" id="home" aria-labelledby="intro-title">
+                <p class="section-kicker" data-th="ยินดีที่ได้รู้จัก" data-en="A little about me">ยินดีที่ได้รู้จัก</p>
+                <h2
+                    id="intro-title"
+                    data-th="เรียนรู้เทคโนโลยี ลงมือสร้าง และพัฒนาต่ออย่างตั้งใจ"
+                    data-en="Learning technology, building with purpose, and always improving."
+                >เรียนรู้เทคโนโลยี ลงมือสร้าง และพัฒนาต่ออย่างตั้งใจ</h2>
+                <p
+                    class="hero-copy"
+                    data-th="ผมเป็นนักศึกษาสาขาวิทยาการคอมพิวเตอร์ที่สนใจการพัฒนาซอฟต์แวร์และเทคโนโลยีสารสนเทศ ชอบเรียนรู้สิ่งใหม่ คิดวิเคราะห์และแก้ปัญหาอย่างเป็นระบบ พร้อมนำความรู้ไปสร้างโปรแกรมและระบบที่ใช้งานได้จริง"
+                    data-en="I am a computer science student interested in software development and information technology. I enjoy learning new things, analyzing problems systematically, and applying what I learn to build practical programs and systems."
+                >ผมเป็นนักศึกษาสาขาวิทยาการคอมพิวเตอร์ที่สนใจการพัฒนาซอฟต์แวร์และเทคโนโลยีสารสนเทศ ชอบเรียนรู้สิ่งใหม่ คิดวิเคราะห์และแก้ปัญหาอย่างเป็นระบบ พร้อมนำความรู้ไปสร้างโปรแกรมและระบบที่ใช้งานได้จริง</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="#projects" data-th="ชมผลงาน" data-en="Explore my work">ชมผลงาน</a>
+                    <a class="button" href="#contact" data-th="ติดต่อพูดคุย" data-en="Get in touch">ติดต่อพูดคุย</a>
+                </div>
+            </section>
+
+            <section class="content-section" id="profile" aria-labelledby="profile-title">
+                <div class="section-heading">
+                    <h2 id="profile-title" data-th="ประวัติโดยย่อ" data-en="About me">ประวัติโดยย่อ</h2>
+                    <span>Profile</span>
+                </div>
+                <p
+                    class="section-lead"
+                    data-th="ผมตั้งใจพัฒนาทักษะด้านคอมพิวเตอร์และการเขียนโปรแกรมอย่างต่อเนื่อง ชอบศึกษาความรู้ใหม่ ๆ และนำมาทดลองสร้างผลงานที่ใช้งานได้จริง"
+                    data-en="I am committed to continuously developing my computer science and programming skills, exploring new ideas, and applying what I learn to practical projects."
+                >ผมตั้งใจพัฒนาทักษะด้านคอมพิวเตอร์และการเขียนโปรแกรมอย่างต่อเนื่อง ชอบศึกษาความรู้ใหม่ ๆ และนำมาทดลองสร้างผลงานที่ใช้งานได้จริง</p>
+                <dl class="detail-list">
+                    <div><dt data-th="ชื่อ–นามสกุล" data-en="Name">ชื่อ–นามสกุล</dt><dd data-th="นฤสรณ์ วิจิตร" data-en="Naruesorn Wichit">นฤสรณ์ วิจิตร</dd></div>
+                    <div><dt data-th="ชื่อเล่น" data-en="Nickname">ชื่อเล่น</dt><dd data-th="บอส" data-en="Boss">บอส</dd></div>
+                    <div><dt data-th="สาขาวิชา" data-en="Major">สาขาวิชา</dt><dd data-th="วิทยาการคอมพิวเตอร์" data-en="Computer Science">วิทยาการคอมพิวเตอร์</dd></div>
+                    <div><dt data-th="คณะ" data-en="Faculty">คณะ</dt><dd data-th="วิทยาศาสตร์" data-en="Science">วิทยาศาสตร์</dd></div>
+                    <div><dt data-th="สถานศึกษา" data-en="University">สถานศึกษา</dt><dd data-th="มหาวิทยาลัยราชภัฏอุดรธานี" data-en="Udon Thani Rajabhat University">มหาวิทยาลัยราชภัฏอุดรธานี</dd></div>
+                    <div><dt data-th="สถานะ" data-en="Status">สถานะ</dt><dd data-th="นักศึกษาระดับปริญญาตรี ชั้นปีที่ 3" data-en="Third-year undergraduate student">นักศึกษาระดับปริญญาตรี ชั้นปีที่ 3</dd></div>
+                </dl>
+            </section>
+
+            <section class="content-section" id="interests" aria-labelledby="focus-title">
+                <div class="section-heading">
+                    <h2 id="focus-title" data-th="สิ่งที่สนใจ" data-en="Areas of interest">สิ่งที่สนใจ</h2>
+                    <span>Interests</span>
+                </div>
+                <div class="card-grid">
+                    <article class="info-card">
+                        <h3>Software &amp; Web Development</h3>
+                        <p data-th="พัฒนาโปรแกรมและเว็บไซต์ พร้อมต่อยอดความรู้ด้าน Frontend และ Backend" data-en="Building applications and websites while growing my frontend and backend development skills.">พัฒนาโปรแกรมและเว็บไซต์ พร้อมต่อยอดความรู้ด้าน Frontend และ Backend</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Data &amp; System Design</h3>
+                        <p data-th="ออกแบบฐานข้อมูล วิเคราะห์ระบบ และฝึกคิดแก้ปัญหาอย่างเป็นขั้นตอน" data-en="Designing databases, analyzing systems, and approaching problems step by step.">ออกแบบฐานข้อมูล วิเคราะห์ระบบ และฝึกคิดแก้ปัญหาอย่างเป็นขั้นตอน</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>AI, Data Science &amp; Cybersecurity</h3>
+                        <p data-th="สนใจศึกษาเทคโนโลยีปัญญาประดิษฐ์ วิทยาศาสตร์ข้อมูล และความมั่นคงปลอดภัยไซเบอร์" data-en="Exploring artificial intelligence, data science, and cybersecurity.">สนใจศึกษาเทคโนโลยีปัญญาประดิษฐ์ วิทยาศาสตร์ข้อมูล และความมั่นคงปลอดภัยไซเบอร์</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="content-section" id="skills" aria-labelledby="skills-title">
+                <div class="section-heading">
+                    <h2 id="skills-title" data-th="ทักษะและความสามารถ" data-en="Skills & capabilities">ทักษะและความสามารถ</h2>
+                    <span>Technical Skills</span>
+                </div>
+                <div class="card-grid">
+                    <article class="skill-card">
+                        <h3 data-th="ภาษาโปรแกรม" data-en="Programming languages">ภาษาโปรแกรม</h3>
+                        <ul class="tag-list">
+                            <li>TypeScript</li><li>JavaScript</li><li>Python</li>
+                            <li>C</li><li>SQL</li><li>Kotlin</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-th="พัฒนาเว็บและ Backend" data-en="Web & backend development">พัฒนาเว็บและ Backend</h3>
+                        <ul class="tag-list">
+                            <li>Angular</li><li>HTML5</li><li>CSS</li>
+                            <li>Node.js</li><li>PHP</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-th="ฐานข้อมูลและออกแบบระบบ" data-en="Databases & system design">ฐานข้อมูลและออกแบบระบบ</h3>
+                        <ul class="tag-list">
+                            <li>MySQL</li><li>Database Design</li><li>SQL Queries</li>
+                            <li>ER Diagram</li><li>DFD</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3 data-th="เครื่องมือพัฒนา" data-en="Development tools">เครื่องมือพัฒนา</h3>
+                        <ul class="tag-list">
+                            <li>Git</li><li>GitHub</li><li>Visual Studio Code</li>
+                            <li>XAMPP</li><li>Claude</li><li>Codex</li><li>Gemini</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="content-section">
+                    <div class="section-heading">
+                        <h3 data-th="ทักษะการทำงาน" data-en="Professional strengths">ทักษะการทำงาน</h3>
+                        <span>Strengths</span>
+                    </div>
+                    <ul class="tag-list">
+                        <li data-th="การแก้ปัญหา" data-en="Problem solving">การแก้ปัญหา</li>
+                        <li data-th="การคิดวิเคราะห์และเชิงอัลกอริทึม" data-en="Analytical & algorithmic thinking">การคิดวิเคราะห์และเชิงอัลกอริทึม</li>
+                        <li data-th="การวิเคราะห์และออกแบบระบบ" data-en="System analysis & design">การวิเคราะห์และออกแบบระบบ</li>
+                        <li data-th="การสื่อสาร" data-en="Communication">การสื่อสาร</li>
+                        <li data-th="การทำงานเป็นทีม" data-en="Teamwork & collaboration">การทำงานเป็นทีม</li>
+                        <li data-th="การเรียนรู้ด้วยตนเองและการปรับตัว" data-en="Self-learning & adaptability">การเรียนรู้ด้วยตนเองและการปรับตัว</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <div class="section-heading">
+                        <h3 data-th="ภาษา" data-en="Languages">ภาษา</h3>
+                        <span>Languages</span>
+                    </div>
+                    <dl class="detail-list">
+                        <div><dt data-th="ภาษาไทย" data-en="Thai">ภาษาไทย</dt><dd data-th="ดีเยี่ยม" data-en="Fluent">ดีเยี่ยม</dd></div>
+                        <div><dt data-th="ภาษาอังกฤษ" data-en="English">ภาษาอังกฤษ</dt><dd data-th="ระดับพื้นฐาน" data-en="Basic">ระดับพื้นฐาน</dd></div>
+                    </dl>
+                </div>
+            </section>
+
+            <section class="content-section" id="education" aria-labelledby="education-title">
+                <div class="section-heading">
+                    <h2 id="education-title" data-th="ประวัติการศึกษา" data-en="Education">ประวัติการศึกษา</h2>
+                    <span>Education</span>
+                </div>
+                <article class="education-item">
+                    <h3 data-th="ปริญญาตรี สาขาวิทยาการคอมพิวเตอร์" data-en="B.Sc. in Computer Science">ปริญญาตรี สาขาวิทยาการคอมพิวเตอร์</h3>
+                    <span class="item-meta" data-th="พ.ศ. 2567 – ปัจจุบัน · กำลังศึกษา" data-en="2024 – Present · In progress">พ.ศ. 2567 – ปัจจุบัน · กำลังศึกษา</span>
+                    <p><strong data-th="มหาวิทยาลัยราชภัฏอุดรธานี" data-en="Udon Thani Rajabhat University">มหาวิทยาลัยราชภัฏอุดรธานี</strong> · <span data-th="คณะวิทยาศาสตร์" data-en="Faculty of Science">คณะวิทยาศาสตร์</span></p>
+                    <p data-th="ระดับปริญญาตรี ชั้นปีที่ 3 · GPA 2.79" data-en="Third-year undergraduate · GPA 2.79">ระดับปริญญาตรี ชั้นปีที่ 3 · GPA 2.79</p>
+                </article>
+                <article class="education-item">
+                    <h3 data-th="มัธยมศึกษาตอนปลาย" data-en="Upper secondary education">มัธยมศึกษาตอนปลาย</h3>
+                    <span class="item-meta" data-th="พ.ศ. 2560 – 2566" data-en="2017 – 2023">พ.ศ. 2560 – 2566</span>
+                    <p><strong data-th="โรงเรียนศรีวิไลวิทยา" data-en="Sriwilai Witthaya School">โรงเรียนศรีวิไลวิทยา</strong></p>
+                    <p data-th="แผนการเรียนวิทยาศาสตร์–คณิตศาสตร์" data-en="Science–Mathematics program">แผนการเรียนวิทยาศาสตร์–คณิตศาสตร์</p>
+                </article>
+                <article class="education-item">
+                    <h3 data-th="ประถมศึกษาปีที่ 1–6" data-en="Primary education, Grades 1–6">ประถมศึกษาปีที่ 1–6</h3>
+                    <span class="item-meta" data-th="สำเร็จการศึกษา พ.ศ. 2560" data-en="Completed in 2017">สำเร็จการศึกษา พ.ศ. 2560</span>
+                    <p><strong data-th="โรงเรียนบ้านนาแสง" data-en="Ban Na Saeng School">โรงเรียนบ้านนาแสง</strong></p>
+                </article>
+            </section>
+
+            <section class="content-section" id="activities" aria-labelledby="activities-title">
+                <div class="section-heading">
+                    <h2 id="activities-title" data-th="กิจกรรมและประสบการณ์" data-en="Activities & experience">กิจกรรมและประสบการณ์</h2>
+                    <span>Activities</span>
+                </div>
+                <article class="activity-item activity-feature">
+                    <figure class="activity-figure">
+                        <img
+                            src="assets/competitive-programming-2025.png"
+                            alt="นฤสรณ์และผู้เข้าร่วมการแข่งขัน Competitive Programming 2025 ที่จังหวัดอุบลราชธานี"
+                            data-th-alt="นฤสรณ์และผู้เข้าร่วมการแข่งขัน Competitive Programming 2025 ที่จังหวัดอุบลราชธานี"
+                            data-en-alt="Naruesorn and fellow participants at Competitive Programming 2025 in Ubon Ratchathani"
+                            loading="lazy"
+                        >
+                    </figure>
+                    <div class="activity-copy">
+                        <h3 data-th="การแข่งขันเขียนโปรแกรมระดับอุดมศึกษา" data-en="University-level programming competition">การแข่งขันเขียนโปรแกรมระดับอุดมศึกษา</h3>
+                        <span class="item-meta" data-th="Competitive Programming 2025 · ครั้งที่ 3" data-en="Competitive Programming 2025 · 3rd event">Competitive Programming 2025 · ครั้งที่ 3</span>
+                        <p data-th="เข้าร่วมการแข่งขันเขียนโปรแกรมด้วยภาษาคอมพิวเตอร์ ณ จังหวัดอุบลราชธานี ได้ฝึกการคิดเชิงอัลกอริทึม การแก้ปัญหา และการนำความรู้ด้านคอมพิวเตอร์ไปประยุกต์ใช้ภายใต้โจทย์การแข่งขัน" data-en="Participated in a university-level computer programming competition in Ubon Ratchathani, practicing algorithmic thinking, problem solving, and applying computer science knowledge to competition problems.">เข้าร่วมการแข่งขันเขียนโปรแกรมด้วยภาษาคอมพิวเตอร์ ณ จังหวัดอุบลราชธานี ได้ฝึกการคิดเชิงอัลกอริทึม การแก้ปัญหา และการนำความรู้ด้านคอมพิวเตอร์ไปประยุกต์ใช้ภายใต้โจทย์การแข่งขัน</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="content-section" id="projects" aria-labelledby="projects-title">
+                <div class="section-heading">
+                    <h2 id="projects-title" data-th="ผลงาน" data-en="Projects">ผลงาน</h2>
+                    <span>Selected Work</span>
+                </div>
+                <article class="project-item">
+                    <h3>Personal Portfolio Website</h3>
+                    <span class="item-meta">HTML · CSS · JavaScript</span>
+                    <p data-th="เว็บไซต์แนะนำประวัติ ทักษะ การศึกษา และกิจกรรม ออกแบบให้ใช้งานได้ทั้งบนหน้าจอคอมพิวเตอร์และโทรศัพท์" data-en="A personal website presenting my profile, skills, education, and activities, designed for both desktop and mobile.">เว็บไซต์แนะนำประวัติ ทักษะ การศึกษา และกิจกรรม ออกแบบให้ใช้งานได้ทั้งบนหน้าจอคอมพิวเตอร์และโทรศัพท์</p>
+                    <p><a class="text-link" href="https://github.com/Naruesorn115/naruesorn115.io" target="_blank" rel="noopener noreferrer" data-th="ดูซอร์สโค้ดบน GitHub" data-en="View source on GitHub">ดูซอร์สโค้ดบน GitHub</a></p>
+                </article>
+                <article class="project-item">
+                    <h3>GitHub Repositories</h3>
+                    <span class="item-meta" data-th="โค้ดและการเรียนรู้" data-en="Code & learning">โค้ดและการเรียนรู้</span>
+                    <p data-th="รวมโปรเจกต์และโค้ดที่ใช้ฝึกฝนการเขียนโปรแกรมและพัฒนาทักษะด้านคอมพิวเตอร์" data-en="A collection of projects and code for practicing programming and developing computer science skills.">รวมโปรเจกต์และโค้ดที่ใช้ฝึกฝนการเขียนโปรแกรมและพัฒนาทักษะด้านคอมพิวเตอร์</p>
+                    <p><a class="text-link" href="https://github.com/Naruesorn115?tab=repositories" target="_blank" rel="noopener noreferrer" data-th="ดู Repository ทั้งหมด" data-en="View all repositories">ดู Repository ทั้งหมด</a></p>
+                </article>
+            </section>
+
+            <section class="content-section" id="contact" aria-labelledby="contact-title">
+                <div class="section-heading">
+                    <h2 id="contact-title" data-th="ติดต่อพูดคุย" data-en="Get in touch">ติดต่อพูดคุย</h2>
+                    <span>Contact</span>
+                </div>
+                <p class="section-lead" data-th="ยินดีติดต่อแลกเปลี่ยนความคิดเห็นหรือพูดคุยเรื่องการพัฒนาซอฟต์แวร์" data-en="Feel free to get in touch to exchange ideas or talk about software development.">ยินดีติดต่อแลกเปลี่ยนความคิดเห็นหรือพูดคุยเรื่องการพัฒนาซอฟต์แวร์</p>
+                <ul class="contact-list">
+                    <li>
+                        <span class="contact-label" data-th="อีเมล" data-en="Email">อีเมล</span>
+                        <a href="mailto:Naruesorn48@gmail.com">Naruesorn48@gmail.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-label" data-th="โทรศัพท์" data-en="Phone">โทรศัพท์</span>
+                        <a href="tel:+66918642912">091-864-2912</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">GitHub</span>
+                        <a href="https://github.com/Naruesorn115" target="_blank" rel="noopener noreferrer">github.com/Naruesorn115</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">Facebook</span>
+                        <a href="https://www.facebook.com/naruesorn.wichit" target="_blank" rel="noopener noreferrer">naruesorn.wichit</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">LINE ID</span>
+                        <span>bozzaa139</span>
+                    </li>
+                    <li>
+                        <span class="contact-label" data-th="ที่อยู่โดยประมาณ" data-en="Location">ที่อยู่โดยประมาณ</span>
+                        <span data-th="จังหวัดบึงกาฬ" data-en="Bueng Kan, Thailand">จังหวัดบึงกาฬ</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p data-th="นฤสรณ์ วิจิตร · Portfolio" data-en="Naruesorn Wichit · Portfolio">นฤสรณ์ วิจิตร · Portfolio</p>
+            <p><a href="mailto:Naruesorn48@gmail.com">Naruesorn48@gmail.com</a></p>
+        </footer>
     </div>
-
     <script src="profile-photo.js"></script>
+    <script src="language.js"></script>
 </body>
 </html>
